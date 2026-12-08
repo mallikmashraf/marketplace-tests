@@ -1,0 +1,1018 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Projects\\testing-projects\\marketplace-tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chromium"
+    ],
+    "configFile": "C:\\Projects\\testing-projects\\marketplace-tests\\playwright.config.ts",
+    "rootDir": "C:/Projects/testing-projects/marketplace-tests/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Projects/testing-projects/marketplace-tests/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Projects/testing-projects/marketplace-tests/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "chromium",
+        "testDir": "C:\\Projects\\testing-projects\\marketplace-tests\\tests",
+        "snapshotDir": "C:\\Projects\\testing-projects\\marketplace-tests\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://marketplace.intelligentdive.com",
+          "screenshot": "on",
+          "trace": "on",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tc02-product-navigation.spec.ts",
+      "file": "tc02-product-navigation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-02 Clicking a product opens its details page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10741,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Product cards found: \u001b[33m31\u001b[39m\n"
+                    },
+                    {
+                      "text": "Clicking product that points to: /en/p/srimangal-first-flush-golden-tip-tea\n"
+                    },
+                    {
+                      "text": "Landed on: https://marketplace.intelligentdive.com/en/p/srimangal-first-flush-golden-tip-tea\n"
+                    },
+                    {
+                      "text": "Details page heading: Srimangal First Flush Golden Tip Black Tea (250g Tin)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T17:20:51.396Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc02-product-navigation-TC-a9ae9-duct-opens-its-details-page-chromium\\test-finished-1.png"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc02-product-navigation-TC-a9ae9-duct-opens-its-details-page-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac5e9c9a28d57c3513c8-37309ed84bf311a80668",
+          "file": "tc02-product-navigation.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tc03-quantity-stock.spec.ts",
+      "file": "tc03-quantity-stock.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-03 Quantity and stock limit",
+          "file": "tc03-quantity-stock.spec.ts",
+          "line": 75,
+          "column": 6,
+          "specs": [
+            {
+              "title": "quantity starts at 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6902,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:20:51.398Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--ae070--limit-quantity-starts-at-1-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--ae070--limit-quantity-starts-at-1-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-07b5cbebbdd7a491b640",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "plus increases and minus decreases by 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4708,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:04.954Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--f8dd5-es-and-minus-decreases-by-1-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--f8dd5-es-and-minus-decreases-by-1-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-7f982c81caf411564a56",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "quantity never goes below 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3841,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:10.021Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--115e9-quantity-never-goes-below-1-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--115e9-quantity-never-goes-below-1-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-96fee3ac7549a9d4882d",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "STOCK: + stops at a limit and never exceeds stock",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observed max quantity",
+                      "description": "10"
+                    },
+                    {
+                      "type": "stock shown on page",
+                      "description": "65"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5490,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[/en/p/srimangal-first-flush-golden-tip-tea] observed max = 10, stock on page = 65\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:13.964Z",
+                      "annotations": [
+                        {
+                          "type": "observed max quantity",
+                          "description": "10"
+                        },
+                        {
+                          "type": "stock shown on page",
+                          "description": "65"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--d6b18-mit-and-never-exceeds-stock-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--d6b18-mit-and-never-exceeds-stock-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-be410864fda481cddadc",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 107,
+              "column": 3
+            },
+            {
+              "title": "STOCK: extra + clicks at the limit change nothing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6975,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:19.730Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--7ca01-at-the-limit-change-nothing-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--7ca01-at-the-limit-change-nothing-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-27c710977e4c119479f1",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 125,
+              "column": 3
+            },
+            {
+              "title": "STOCK: minus still works from the limit",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5849,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:27.168Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--8f6e7--still-works-from-the-limit-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--8f6e7--still-works-from-the-limit-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-06afbe637de3442159f3",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 136,
+              "column": 3
+            },
+            {
+              "title": "STOCK: typing a huge number cannot beat the limit (input box only)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "quantity is not an input box",
+                      "location": {
+                        "file": "C:\\Projects\\testing-projects\\marketplace-tests\\tests\\tc03-quantity-stock.spec.ts",
+                        "line": 148,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "skipped",
+                      "duration": 3393,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:33.318Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "quantity is not an input box",
+                          "location": {
+                            "file": "C:\\Projects\\testing-projects\\marketplace-tests\\tests\\tc03-quantity-stock.spec.ts",
+                            "line": 148,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--a6939-t-the-limit-input-box-only--chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc03-quantity-stock-TC-03--a6939-t-the-limit-input-box-only--chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b4899998ead403fc8a62-04dffd1185d52f6b502a",
+              "file": "tc03-quantity-stock.spec.ts",
+              "line": 146,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tc04-popup-and-minicart.spec.ts",
+      "file": "tc04-popup-and-minicart.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04 Add to Cart popup and mini cart",
+          "file": "tc04-popup-and-minicart.spec.ts",
+          "line": 99,
+          "column": 6,
+          "specs": [
+            {
+              "title": "DISCOVER: popup and mini cart structure",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 11742,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "HEADER CART LINKS BEFORE: [\n  \u001b[32m'<a data-testid=\"header-cart\" aria-label=\"Cart\" class=\"hover:text-white transition inline-flex items-center gap-1.5\" href=\"/en/cart\">Cart</a>'\u001b[39m,\n  \u001b[32m'<a data-testid=\"main-header-cart\" class=\"flex items-center gap-2 px-3.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:border-emerald-500 hover:text-emerald-700 font-bold text-xs sm:text-sm transition shadow-sm cursor-pointer\" href=\"/en/cart\"><svg class=\"w-4 h-4 text-emerald-600 shrink-0\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"></path></svg><span>Cart</span></a>'\u001b[39m\n]\n"
+                        },
+                        {
+                          "text": "mini cart count BEFORE: \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "POPUP VISIBLE: \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "POPUP TEXT: ✓\nItem Added to Your Cart\n×\nSrimangal First Flush Golden Tip Black Tea (250g Tin)\n\n250g Tin\n\nQuantity: 3\n৳2,040.00\nView Cart & Checkout\nContinue Shopping\n"
+                        },
+                        {
+                          "text": "POPUP HTML: <div class=\"bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-md w-full p-6 space-y-5\"><div class=\"flex items-center justify-between border-b border-slate-100 pb-3\"><div class=\"flex items-center gap-2.5\"><span class=\"w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-black\">✓</span><h3 class=\"font-bold text-slate-900 text-base\">Item Added to Your Cart</h3></div><button type=\"button\" class=\"text-slate-400 hover:text-slate-700 text-xl font-bold leading-none cursor-pointer\" aria-label=\"Close\">×</button></div><div class=\"flex gap-4 items-center bg-slate-50 p-3.5 rounded-xl border border-slate-200/60\"><img alt=\"\" class=\"w-16 h-16 rounded-lg object-cover border bg-white shrink-0\" src=\"/images/products/sylvan-tea.jpg\"><div class=\"min-w-0 flex-1\"><h4 class=\"font-bold text-xs sm:text-sm text-slate-900 truncate\">Srimangal First Flush Golden Tip Black Tea (250g Tin)</h4><p class=\"text-xs text-slate-500 mt-0.5\">250g Tin</p><div class=\"flex items-center justify-between mt-1.5 text-xs font-semibold\"><span class=\"text-slate-600\">Quantity: 3</span><span class=\"text-slate-900 font-extrabold text-sm\">৳2,040.00</span></div></div></div><div class=\"space-y-2 pt-1\"><a class=\"block w-full text-center py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm rounded-xl shadow-sm transition\" href=\"/en/cart\">View Cart &amp; Checkout</a><button type=\"button\" class=\"block w-full text-center py-2 px-4 border border-slate-200 hover:bg-slate-50 text-slate-700 font-semibold text-xs sm:text-sm rounded-xl transition cursor-pointer\">Continue Shopping</button></div></div>\n"
+                        },
+                        {
+                          "text": "HEADER CART LINKS AFTER: [\n  \u001b[32m'<a data-testid=\"header-cart\" aria-label=\"Cart, 3 items\" class=\"hover:text-white transition inline-flex items-center gap-1.5\" href=\"/en/cart\">Cart<span class=\"min-w-[1.25rem] h-5 px-1.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold inline-flex items-center justify-center\">3</span></a>'\u001b[39m,\n  \u001b[32m'<a data-testid=\"main-header-cart\" class=\"flex items-center gap-2 px-3.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:border-emerald-500 hover:text-emerald-700 font-bold text-xs sm:text-sm transition shadow-sm cursor-pointer\" href=\"/en/cart\"><svg class=\"w-4 h-4 text-emerald-600 shrink-0\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"></path></svg><span>Cart</span><span class=\"px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[11px] font-black\">3</span></a>'\u001b[39m\n]\n"
+                        },
+                        {
+                          "text": "mini cart count AFTER: \u001b[33m3\u001b[39m\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:20:51.396Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-28b49-pup-and-mini-cart-structure-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-28b49-pup-and-mini-cart-structure-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-b90a6ac50d654f015c32",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 107,
+              "column": 3
+            },
+            {
+              "title": "TC-04d: popup appears with both buttons after Add to Cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 3671,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:09.831Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-85119-h-buttons-after-Add-to-Cart-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-85119-h-buttons-after-Add-to-Cart-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-aec3a75f931e01e876b3",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 126,
+              "column": 3
+            },
+            {
+              "title": "TC-04e: \"View Cart and Checkout\" opens the cart with the item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 5457,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:13.650Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-14ff3-pens-the-cart-with-the-item-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-14ff3-pens-the-cart-with-the-item-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-86f566ca98e68c9e8905",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 135,
+              "column": 3
+            },
+            {
+              "title": "TC-04f: \"Continue Shopping\" closes the popup and resumes the page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7203,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:19.366Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-847ea--popup-and-resumes-the-page-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-847ea--popup-and-resumes-the-page-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-c9df8b80f3633df48588",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 148,
+              "column": 3
+            },
+            {
+              "title": "TC-04g: mini cart number is accurate after adding",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4897,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:26.843Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-233b8-er-is-accurate-after-adding-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-233b8-er-is-accurate-after-adding-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-bca3dad3022503e27c66",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 161,
+              "column": 3
+            },
+            {
+              "title": "TC-04h: mini cart keeps adding up when you continue shopping",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "quantity box after Continue Shopping",
+                      "description": "3"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7771,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T17:21:32.020Z",
+                      "annotations": [
+                        {
+                          "type": "quantity box after Continue Shopping",
+                          "description": "3"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-442ef--when-you-continue-shopping-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc04-popup-and-minicart-TC-442ef--when-you-continue-shopping-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8092b1cdeff50847d7e2-58bcad4e7819ecb28d41",
+              "file": "tc04-popup-and-minicart.spec.ts",
+              "line": 177,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tc05-checkout-validation-full.spec.ts",
+      "file": "tc05-checkout-validation-full.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05 Checkout validation",
+          "file": "tc05-checkout-validation-full.spec.ts",
+          "line": 23,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05a: empty form shows validation errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 9387,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click Continue to delivery with every field empty",
+                          "duration": 47
+                        },
+                        {
+                          "title": "Check all validation messages are shown",
+                          "duration": 58
+                        },
+                        {
+                          "title": "Check the form did not move on",
+                          "duration": 8
+                        }
+                      ],
+                      "startTime": "2026-12-08T17:20:51.488Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc05-checkout-validation-f-70002-orm-shows-validation-errors-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc05-checkout-validation-f-70002-orm-shows-validation-errors-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7714fd58ecf0ffab9802-0854f87da300eb1878d6",
+              "file": "tc05-checkout-validation-full.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-05b: correct values are accepted and the form proceeds",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 4542,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill every required field with correct values",
+                          "duration": 126
+                        },
+                        {
+                          "title": "Click Continue to delivery",
+                          "duration": 56
+                        },
+                        {
+                          "title": "Check the form moved on with no errors",
+                          "duration": 64
+                        }
+                      ],
+                      "startTime": "2026-12-08T17:21:07.293Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc05-checkout-validation-f-176e6-epted-and-the-form-proceeds-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\testing-projects\\marketplace-tests\\test-results\\tc05-checkout-validation-f-176e6-epted-and-the-form-proceeds-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7714fd58ecf0ffab9802-ed7616ef9d96ef12d2e3",
+              "file": "tc05-checkout-validation-full.spec.ts",
+              "line": 49,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T17:20:50.375Z",
+    "duration": 50096.218,
+    "expected": 15,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
